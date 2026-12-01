@@ -1,0 +1,129 @@
+[
+  {
+    "run_id": "run-20261201T173441-2b6e",
+    "started_at": "2026-12-01T17:34:41.784Z",
+    "batches": [
+      {
+        "batch_id": "R01-B001-initial-research",
+        "hash": "cf1fb26583ba",
+        "status": "success",
+        "created": 21,
+        "updated": 0,
+        "unchanged": 0,
+        "sources_new": 28,
+        "errors": []
+      },
+      {
+        "batch_id": "R01-B002-federal-register-api-verification",
+        "hash": "5a3017a4ce63",
+        "status": "success",
+        "created": 0,
+        "updated": 5,
+        "unchanged": 0,
+        "sources_new": 5,
+        "errors": []
+      }
+    ],
+    "status": "success",
+    "finished_at": "2026-12-01T17:34:41.786Z",
+    "coverage": {
+      "from": "2026-11-25",
+      "to": "2026-12-01"
+    },
+    "totals": {
+      "events": 21,
+      "sources": 33,
+      "claims": 75,
+      "changes": 27,
+      "revisions": 26
+    }
+  },
+  {
+    "run_id": "run-20261201T173441-8e71",
+    "started_at": "2026-12-01T17:34:41.834Z",
+    "batches": [
+      {
+        "batch_id": "R01-B001-initial-research",
+        "hash": "cf1fb26583ba",
+        "status": "noop",
+        "created": 0,
+        "updated": 0,
+        "unchanged": 0,
+        "sources_new": 0,
+        "errors": []
+      },
+      {
+        "batch_id": "R01-B002-federal-register-api-verification",
+        "hash": "5a3017a4ce63",
+        "status": "noop",
+        "created": 0,
+        "updated": 0,
+        "unchanged": 0,
+        "sources_new": 0,
+        "errors": []
+      }
+    ],
+    "status": "success",
+    "finished_at": "2026-12-01T17:34:41.835Z",
+    "coverage": {
+      "from": "2026-11-25",
+      "to": "2026-12-01"
+    },
+    "totals": {
+      "events": 21,
+      "sources": 33,
+      "claims": 75,
+      "changes": 27,
+      "revisions": 26
+    }
+  },
+  {
+    "run_id": "run-20261201T174950-f00b",
+    "started_at": "2026-12-01T17:49:50.595Z",
+    "batches": [
+      {
+        "batch_id": "R01-B001-initial-research",
+        "hash": "cf1fb26583ba",
+        "status": "noop",
+        "created": 0,
+        "updated": 0,
+        "unchanged": 0,
+        "sources_new": 0,
+        "errors": []
+      },
+      {
+        "batch_id": "R01-B002-federal-register-api-verification",
+        "hash": "5a3017a4ce63",
+        "status": "noop",
+        "created": 0,
+        "updated": 0,
+        "unchanged": 0,
+        "sources_new": 0,
+        "errors": []
+      },
+      {
+        "batch_id": "R02-B003-acceptance-window-research",
+        "hash": "505429a6b64b",
+        "status": "success",
+        "created": 1,
+        "updated": 1,
+        "unchanged": 0,
+        "sources_new": 1,
+        "errors": []
+      }
+    ],
+    "status": "success",
+    "finished_at": "2026-12-01T17:49:50.602Z",
+    "coverage": {
+      "from": "2026-11-25",
+      "to": "2026-12-01"
+    },
+    "totals": {
+      "events": 22,
+      "sources": 34,
+      "claims": 82,
+      "changes": 28,
+      "revisions": 28
+    }
+  }
+]

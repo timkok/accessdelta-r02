@@ -1,0 +1,15 @@
+{
+  "name": "accessdelta",
+  "version": "1.0.0-r01",
+  "private": true,
+  "description": "AccessDelta — US pharma market access, pricing & reimbursement change desk (R01)",
+  "license": "UNLICENSED",
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "ingest": "node pipeline/ingest.js",
+    "build": "node pipeline/build.js",
+    "update": "node pipeline/ingest.js && node pipeline/build.js",
+    "test": "node tests/run-tests.js",
+    "serve": "python3 -m http.server 4402 --bind 127.0.0.1 --directory site/dist"
+  }
+}
